@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+}
+
+/* Login */
+#login {
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+input, button {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Carta */
+.carta {
+    position: relative;
+    z-index: 2;
+    background: white;
+    padding: 40px;
+    max-width: 700px;
+    margin: 50px auto;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.galeria img {
+    width: 150px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Corazones */
+.corazones {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.corazon {
+    position: absolute;
+    bottom: -10px;
+    animation: subir 5s linear forwards;
+}
+
+@keyframes subir {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}

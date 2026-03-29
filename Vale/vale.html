@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para el amor de mi vida❤️</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+
+    <!-- Música de fondo -->
+    <audio id="musica" loop>
+        <source src="camila_-_solo_para_ti_alt._version@nicooponcee.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Corazones -->
+    <div class="corazones"></div>
+
+    <!-- Pantalla de contraseña -->
+    <div id="login">
+        <h2>Ingresa la contraseña 💖</h2>
+        <input type="password" id="password" placeholder="Contraseña">
+        <button onclick="verificar()">Entrar</button>
+        <p id="error"></p>
+    </div>
+
+    <!-- Contenido -->
+    <div id="contenido" style="display:none;">
+        <div class="carta">
+            <h1>Para el amor de mi vida ❤️</h1>
+
+            <p>
+                El motivo por el cual estoy haciendo esto es para demostrarte y que sepas y estes consciente de 
+                lo mucho que te amo, primero que nada agradecerte porque a dia de hoy eres lo mas lindo que me pudo haber pasado, 
+                conocerte fue una de las mejores decisiones que he tomado en mi vida, aun recuerdo el primer mensaje siendote honesto 
+                no sabia ni que mandarte para llamar tu atencion o simplemente para que al momento de verlo dijeras que no soy como 
+                cualquier otro, gracias a dios todo salio bien pero yo se que fue por algo y es porque desde ese dia ibamos a pasar 
+                el resto de nuestra vida juntos, ya que yo no pienso dejarte jamas, eres la mejor niña que pude haber conocido, tan dulce, 
+                tan linda, tan graciosa amo que siempre me sacas una sonrisa con cualquier cosa q dices, amo tu forma de ser que al igual que 
+                la mia somos demasiado intensos, yo se que podriamos decirnos todo el dia que nos amamos y que nos extrañamos y aun asi 
+                faltarian mensajes para llegar a cuanto nos amamos y nos extrañamos, eso amo de ti que siempre me demuestras que me amas 
+                y sinceramente me siento amado demasiado por ti, espero q sientas lo mismo la verdad porque te amo con todo mi ser,
+                honestamente no pienso dejarte ir, al contrario solo pienso en las cosas que haremos juntos y todas experiencias 
+                lindas que tendremos, porque contigo quiero algo bien, algo lindo, algo como de pelicula, que la gente nos vea y diga 
+                quisiera algun dia tener algo asi como ellos, y obviamente me encantas tambien fisicamente, amo tus ojitos son los 
+                ojitos mas lindos que he visto en mi vida, amo tu voz tan dulce, amo tu sonrisa me enamoro mas cada que la veo, tus pequitas que aunque a ti no te gusten tanto yo amo, la vdd estaba muy nervioso 
+                la primera vez q nos ibamos a ver porque en mi mente solo pasaba de que y si no le gusto o si no le gusta tanto el 
+                contacto fisico que despues me di cuenta que los dos lo amamos, amo que nos la pasamos jugando como si fueramos niños, amo 
+                que convertimos cualquier cosa xs en algo bonito, y desde esa vez que te vi por primera vez y estuvimos juntos por 
+                primera vez supe que eras tu con la que quiero pasar mi vida entera, en pocas palabras eres mi todo, despues de eso 
+                amo cada dia que pasa porque se que tengo en mi vida y no quiero que te vayas, ojala pudiera explicar con palabras 
+                todo lo que siento por ti, pero lo que si podria decirte es lo linda que haces mi vida ahora.
+                </p>
+
+                 <p> 
+                Amarte es la experiencia mas 
+                increible de mi vida, no hay dia que no agradezca por tenerte, por compartir contigo cada abrazo, cada risa, cada palabra, me 
+                derrite escucharte hablar, ver como se iluminan tus ojitos, estoy realmente enamorado de ti y no solo por tu fisico, si no 
+                porque eres realmente la mujer que quiero, la que le devolvio el brillo a mis ojos, que hizo que mis dias grises 
+                volvieran a pintarse, me enamore de ti porque me enseñaste que el amor real si existe, gracias por regalarme la oportunidad 
+                de amarte y dejarme ser parte de tu mundo, siento una gran explosion de emociones y eso es gracias a ti 
+                
+                 TE AMO AMOR.
+
+                
+
+
+            </p>
+
+            <p>
+                Gracias por estar conmigo, por hacerme feliz
+                y por compartir tu vida conmigo 💕
+            </p>
+
+            <div class="firma">
+                Con todo mi amor,<br> Antwone
+            </div>
+
+            <div class="galeria">
+                <img src="IMG_5381[1].JPG"> 
+                <img src="IMG_5445[1].JPG">
+                
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function verificar() {
+            var pass = document.getElementById("password").value;
+            var correcta = "emoone";
+
+            if (pass === correcta) {
+                document.getElementById("login").style.display = "none";
+                document.getElementById("contenido").style.display = "block";
+                
+                // Reproducir música
+                document.getElementById("musica").play();
+
+                // Crear corazones
+                crearCorazones();
+            } else {
+                document.getElementById("error").innerText = "Contraseña incorrecta 😢";
+            }
+        }
+
+        function crearCorazones() {
+            const contenedor = document.querySelector(".corazones");
+
+            setInterval(() => {
+                const corazon = document.createElement("div");
+                corazon.classList.add("corazon");
+                corazon.innerHTML = "❤️";
+
+                corazon.style.left = Math.random() * 100 + "vw";
+                corazon.style.fontSize = (Math.random() * 20 + 20) + "px";
+
+                contenedor.appendChild(corazon);
+
+                setTimeout(() => {
+                    corazon.remove();
+                }, 5000);
+
+            }, 300);
+        }
+    </script>
+
+</body>
+</html>
